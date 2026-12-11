@@ -1,0 +1,32 @@
+# Arduino IDE
+*.bin
+*.elf
+*.hex
+*.eep
+
+# Build / generated files
+build/
+build-*/
+out/
+*.tmp
+
+# VS Code
+.vscode/
+
+# PlatformIO
+.pio/
+.platformio/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.swp
+# Desktop simulator output
+extras/simulator/.deps/
+extras/simulator/shots/
+extras/simulator/sim
+extras/simulator/simfs/
+__pycache__/
